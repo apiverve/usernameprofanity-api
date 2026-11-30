@@ -1,0 +1,16 @@
+name: apiverve_usernameprofanity
+description: "Username Profanity flags offensive or inappropriate usernames before they reach your database. Send any candidate handle to receive a clear true or false profanity check result; paid plans add the matched words and categories, reserved-name and contact-detail checks, a masked version of the username and a single allowed verdict."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/usernameprofanity?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/usernameprofanity-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
